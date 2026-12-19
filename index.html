@@ -236,6 +236,8 @@
       cursor: pointer;
       transition: transform 0.45s cubic-bezier(0.25, 1.35, 0.35, 1);
     }
+    #dogGroup { transform-origin: 190px 210px; }
+    #catGroup { transform-origin: 300px 210px; }
 
     .dog-tail {
       transform-origin: 146px 186px;
@@ -294,7 +296,7 @@
 
     #cuddleHeart {
       opacity: 0;
-      transform-origin: 248px 128px;
+      transform-origin: 246px 96px;
       transition: opacity 0.4s ease;
     }
     #cuddleHeart.show {
@@ -734,7 +736,7 @@
 
     <!-- Sân khấu vườn hoa gốc cây anh đào -->
     <div class="garden-stage" id="gardenStage">
-      <div class="duo-bubble" id="duoBubble">Cún: "Bé Mèo ơi, lại gốc cây này Cún hỏi xíu nè!" 🐶</div>
+      <div class="duo-bubble" id="duoBubble">Meoo Meoo ơi, lại đây anh hỏi xíu nee 🐶</div>
 
       <svg class="stage-svg" viewBox="0 0 460 245" xmlns="http://www.w3.org/2000/svg">
         <!-- Mặt trời dịu -->
@@ -956,6 +958,25 @@
               <path d="M 295 154 Q 301 161 307 154" fill="none" stroke="#ff4d7d" stroke-width="2.5" stroke-linecap="round" />
             </g>
 
+            <!-- Biểu cảm Bé Mèo: 4. Giận dỗi phồng má -->
+            <g class="cat-face" data-face="pout">
+              <!-- Lông mày cau giận dỗi -->
+              <path d="M 280 132 L 293 136" fill="none" stroke="#4a2c38" stroke-width="2.6" stroke-linecap="round" />
+              <path d="M 322 132 L 309 136" fill="none" stroke="#4a2c38" stroke-width="2.6" stroke-linecap="round" />
+              <!-- Mắt lườm dễ thương -->
+              <circle cx="287" cy="141" r="4.8" fill="#4a2c38" />
+              <circle cx="285.5" cy="139.5" r="1.5" fill="#fff" />
+              <circle cx="315" cy="141" r="4.8" fill="#4a2c38" />
+              <circle cx="313.5" cy="139.5" r="1.5" fill="#fff" />
+              <!-- Má phồng đỏ hây hây -->
+              <ellipse cx="275" cy="151" rx="8.5" ry="5.5" fill="#ff7597" opacity="0.88" />
+              <ellipse cx="327" cy="151" rx="8.5" ry="5.5" fill="#ff7597" opacity="0.88" />
+              <!-- Miệng dỗi cong ngược -->
+              <path d="M 295 157 Q 301 151 307 157" fill="none" stroke="#5a3b47" stroke-width="2.5" stroke-linecap="round" />
+              <!-- Dấu tức giận cute trên trán -->
+              <path d="M 326 122 Q 329 125 326 128 M 332 122 Q 329 125 332 128" fill="none" stroke="#ff3b73" stroke-width="2.2" stroke-linecap="round" />
+            </g>
+
             <!-- Chân mèo -->
             <ellipse cx="288" cy="209" rx="9.5" ry="6.8" fill="#ffffff" stroke="#5a3b47" stroke-width="2.6" />
             <ellipse cx="316" cy="209" rx="9.5" ry="6.8" fill="#ffffff" stroke="#5a3b47" stroke-width="2.6" />
@@ -964,7 +985,7 @@
 
         <!-- Trái tim lớn giữa hai bé khi đồng ý -->
         <g id="cuddleHeart">
-          <path d="M 248 134 C 248 134 228 119 228 106 C 228 97 236 93 243 97 C 246 99 248 102 248 102 C 248 102 250 99 253 97 C 260 93 268 97 268 106 C 268 119 248 134 248 134 Z" fill="#ff3b73" stroke="#fff" stroke-width="2.5" />
+          <path d="M 246 112 C 246 112 227 98 227 85 C 227 76 235 72 241 76 C 244 78 246 81 246 81 C 246 81 248 78 251 76 C 257 72 265 76 265 85 C 265 98 246 112 246 112 Z" fill="#ff3b73" stroke="#fff" stroke-width="2.5" />
         </g>
       </svg>
 
@@ -1159,11 +1180,11 @@
       dogGroup.classList.add('play-poke');
       catGroup.classList.add('play-poke');
       setDogFace('happy');
-      setCatFace('playful');
+      setCatFace('pout');
       spawnStagePop(56, 48, '🐾');
-      spawnStagePop(64, 40, '💢');
-      setBubble('Bé Mèo: "Á à Cún dám chọc đuôi tui hả, ăn vả nè!" 🐱🐾');
-      restoreIdleAfter(1450);
+      spawnStagePop(66, 38, '💢');
+      setBubble('Anh dám chọc em hở hứ 😤🐾');
+      restoreIdleAfter(2200);
     }
 
     function doFlower() {
@@ -1177,7 +1198,7 @@
       setCatFace('love');
       spawnStagePop(54, 46, '🌸');
       spawnStagePop(68, 42, '💖');
-      setBubble('Cún: "Tặng Bé Mèo bông hoa xinh nhất vườn nè!" 🐶🌸');
+      setBubble('Tặng hoa cho bông hoaaa xinh đẹp nhatt nee 🌸💖');
       restoreIdleAfter(1700);
     }
 
@@ -1191,7 +1212,7 @@
       setCatFace('love');
       spawnStagePop(42, 42, '💕');
       spawnStagePop(65, 42, '💕');
-      setBubble('Meow~ Gâu~ Cả hai đứa đều thích được xoa đầu quá chừng 🥰');
+      setBubble('Dễ thuongg quaa 🥰💕');
       restoreIdleAfter(1650);
     }
 
@@ -1272,7 +1293,7 @@
         setDogFace('shock');
         setCatFace('playful');
         dogGroup.classList.add('mood-shock');
-        setBubble('Cún: "Ơ kìa Bé Mèo bấm nhầm đúng hong?!" 😳🐶');
+        setBubble('Ơ kìa em bấm nhầm 😳🐶');
         setTimeout(() => dogGroup.classList.remove('mood-shock'), 450);
       } else if (noCount === 2) {
         moveNoButton();
@@ -1280,7 +1301,7 @@
         btnYes.style.transform = 'scale(1.22)';
         setDogFace('sad');
         setCatFace('cute');
-        setBubble('Cún: "Đừng màaa... Cún mếu thật bây giờ á" 🥺💧');
+        setBubble('Oo nooooooo anh khoccc bayy gioo 🥺💧');
       } else {
         const r = btnNo.getBoundingClientRect();
         spawnBurst(r.left + r.width / 2, r.top + r.height / 2, 30, false);
@@ -1292,7 +1313,7 @@
         btnYes.classList.add('pulse');
         setDogFace('love');
         setCatFace('playful');
-        setBubble('Cún: "Nút Không bay màu rùi! Bé Mèo chỉ được chọn Có thui 😼💖"');
+        setBubble('Hehehe hong có được dauu nheee 😼💖');
         subTitle.textContent = 'Hết đường chạy rùi nha, bấm Có đi nè~';
       }
     });
@@ -1314,7 +1335,7 @@
       setDogFace('love');
       setCatFace('love');
 
-      setBubble('Cún & Bé Mèo: "Yayyy!! Yêu nhau nhiều nhất vườn hoa luôn!!" 🥰💖');
+      setBubble('Loveeee youuuu !!! 🥰💖');
       mainTitle.textContent = 'Biết ngay Bé Mèo yêu Cún mà!';
       subTitle.textContent = 'Từ giờ hai đứa cứ ở bên nhau nghịch suốt ngày nha 🌸✨';
 
